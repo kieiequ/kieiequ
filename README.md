@@ -36,7 +36,7 @@
  <p align="center">
   <img src="https://media.tenor.com/SzO00E0fig4AAAAi/look-this.gif" width="32">
   <b><i>fandoms</i></b>
-  <img src="https://media.tenor.com/4MPME9ymsf8AAAAi/arashi-narukami-arashi-enstars.gif" width="37">
+  <img src="https://media.tenor.com/4MPME9ymsf8AAAAi/arashi-narukami-arashi-enstars.gif" width="50">
 </p>
   
     
