@@ -77,7 +77,7 @@ _i_ _also_ _love_ _or_ _know_ _alot_ _of_ _different_ _media_ _that_ _isn't_ _in
 -----------------------------------------------
  <div id="gisssssfs" align="center">
    
- <img src="https://media.tenor.com/6a_wj7DJYEcAAAAi/bang-dream-anime.gif" width="30"> \\/ omg look thats me and my precious partner i love them soo much !!! \\/ <img src="https://media.tenor.com/Er_yrlxrOIMAAAAi/minato-yukina-bang-dream.gif" width="40">
+ <img src="https://media.tenor.com/6a_wj7DJYEcAAAAi/bang-dream-anime.gif" width="30"> \\/ omg look thats me and my precious partner i love them soo much !!! \\/ <img src="https://media1.tenor.com/m/eWtN7gEQfxIAAAAC/4piece-ensemble-stars.gif" width="38">
  
 <img align="center" width="420" src="https://media1.tenor.com/m/pKndW0V-h54AAAAC/ocean-divider.gif" />
 
