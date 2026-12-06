@@ -36,7 +36,7 @@
  <p align="center">
   <img src="https://media.tenor.com/SzO00E0fig4AAAAi/look-this.gif" width="32">
   <b><i>fandoms</i></b>
-  <img src="https://media.tenor.com/BKaP4maG73oAAAAj/bang-dream-bandori.gif" width="37">
+  <img src="https://tenor.com/p8obU6HwRQo.gif" width="37">
 </p>
   
     
