@@ -40,7 +40,7 @@
  <p align="center">
   <img src="https://media.tenor.com/SzO00E0fig4AAAAi/look-this.gif" width="32">
      <b><i>fandoms</i></b>
-  <img src="https://media.tenor.com/4MPME9ymsf8AAAAi/arashi-narukami-arashi-enstars.gif" width="47">
+  <img src="https://media.tenor.com/4MPME9ymsf8AAAAi/arashi-narukami-arashi-enstars.gif" width="43">
 </p>
   
     
@@ -81,7 +81,7 @@ _i_ _also_ _love_ _or_ _know_ _alot_ _of_ _different_ _media_ _that_ _isn't_ _in
 -----------------------------------------------
  <div id="gisssssfs" align="center">
    
- <img src="https://media.tenor.com/6a_wj7DJYEcAAAAi/bang-dream-anime.gif" width="30"> \\/ omg look thats me and my precious partner i love them soo much !!! \\/ <img src="https://media1.tenor.com/m/eWtN7gEQfxIAAAAC/4piece-ensemble-stars.gif" width="34">
+ <img src="https://media.tenor.com/6a_wj7DJYEcAAAAi/bang-dream-anime.gif" width="29"> \\/ omg look thats me and my precious partner i love them soo much !!! \\/ <img src="https://media1.tenor.com/m/eWtN7gEQfxIAAAAC/4piece-ensemble-stars.gif" width="32">
 
 </div>
 
